@@ -22,7 +22,8 @@
           "ქობულეთი",
           "ქობულეთში",
           "ქობულეთ",
-          "kobuletis"
+          "kobuletis",
+          "Kobuleti"
         ],
         "source": "osm"
       }
@@ -47,7 +48,8 @@
           "chakvi",
           "ჩაქვი",
           "ჩაქვში",
-          "чакв"
+          "чакв",
+          "Chakvi"
         ],
         "source": "osm"
       }
@@ -70,9 +72,12 @@
         "aliases": [
           "махинджаури",
           "makhinjauri",
+          "mahinjauri",
+          "mahindjauri",
           "მახინჯაური",
           "მახინჯაურში",
-          "მახინჯაურ"
+          "მახინჯაურ",
+          "Makhinjauri"
         ],
         "source": "osm"
       }
@@ -99,7 +104,8 @@
           "გონიოში",
           "gonio-kvariati",
           "гонио-квариати",
-          "гонио квариати"
+          "гонио квариати",
+          "Gonio"
         ],
         "source": "osm"
       }
@@ -124,7 +130,8 @@
           "kvariati",
           "კვარიათი",
           "კვარიათში",
-          "კვარიათ"
+          "კვარიათ",
+          "Kvariati"
         ],
         "source": "osm"
       }
@@ -149,7 +156,8 @@
           "sarpi",
           "სარფი",
           "სარფში",
-          "სარფ"
+          "სარფ",
+          "Sarpi"
         ],
         "source": "osm"
       }
@@ -174,7 +182,8 @@
           "tsikhisdziri",
           "ციხისძირი",
           "ციხისძირში",
-          "ციხისძირ"
+          "ციხისძირ",
+          "Tsikhisdziri"
         ],
         "source": "osm"
       }
@@ -199,8 +208,11 @@
           "зеленый мыс",
           "зелёный мыс",
           "green cape",
+          "mtsvane kontskhi",
           "მწვანე კონცხი",
-          "მწვანე კონცხ"
+          "მწვანე კონცხ",
+          "mtsvane_kontskhi",
+          "Mtsvane Kontskhi"
         ],
         "source": "osm"
       }
@@ -224,7 +236,46 @@
           "хелвачаури",
           "khelvachauri",
           "ხელვაჩაური",
-          "ხელვაჩაურ"
+          "ხელვაჩაურ",
+          "Khelvachauri"
+        ],
+        "source": "osm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7374,
+          41.6855
+        ]
+      },
+      "properties": {
+        "city": "tbilisi",
+        "name": "Tbilisi Suburbs",
+        "name_en": "Tbilisi Suburbs",
+        "name_ru": "Окрестности Тбилиси",
+        "name_ka": "თბილისის შემოგარენი",
+        "aliases": [
+          "tbilisi suburbs",
+          "თბილისის შემოგარენი",
+          "окрестности тбилиси",
+          "за городом",
+          "tskneti",
+          "წყნეთი",
+          "tkhinvala",
+          "თხინვალა",
+          "tabakhmela",
+          "ტაბახმელა",
+          "tsavkisi",
+          "წავკისი",
+          "kojori",
+          "კოჯორი",
+          "betania",
+          "ბეთანია",
+          "tbilisi_suburbs",
+          "Tbilisi Suburbs"
         ],
         "source": "osm"
       }
@@ -249,7 +300,8 @@
           "rustavi",
           "რუსთავი",
           "რუსთავში",
-          "რუსთავის"
+          "რუსთავის",
+          "Rustavi"
         ],
         "source": "osm"
       }
@@ -274,7 +326,8 @@
           "mtskheta",
           "მცხეთა",
           "მცხეთაში",
-          "მცხეთის"
+          "მცხეთის",
+          "Mtskheta"
         ],
         "source": "osm"
       }
@@ -300,7 +353,9 @@
           "диди митарби",
           "митарби",
           "დიდი მიტარბი",
-          "მიტარბი"
+          "მიტარბი",
+          "didi_mitarbi",
+          "Didi Mitarbi"
         ],
         "source": "osm"
       }
@@ -323,7 +378,9 @@
         "aliases": [
           "patara mitarbi",
           "патара митарби",
-          "პატარა მიტარბი"
+          "პატარა მიტარბი",
+          "patara_mitarbi",
+          "Patara Mitarbi"
         ],
         "source": "osm"
       }
@@ -349,7 +406,9 @@
           "андезит",
           "бакурианский андезит",
           "ანდეზიტი",
-          "ბაკურიანის ანდეზიტი"
+          "ბაკურიანის ანდეზიტი",
+          "bakurianis_andeziti",
+          "Bakurianis Andeziti"
         ],
         "source": "osm"
       }
@@ -372,7 +431,8 @@
         "aliases": [
           "tsaghveri",
           "цагвери",
-          "წაღვერი"
+          "წაღვერი",
+          "Tsaghveri"
         ],
         "source": "osm"
       }
@@ -395,7 +455,8 @@
         "aliases": [
           "tsemi",
           "цеми",
-          "ცემი"
+          "ცემი",
+          "Tsemi"
         ],
         "source": "osm"
       }
@@ -418,7 +479,8 @@
         "aliases": [
           "tba",
           "тба",
-          "ტბა"
+          "ტბა",
+          "Tba"
         ],
         "source": "osm"
       }
@@ -441,7 +503,8 @@
         "aliases": [
           "kechkhobi",
           "кечхоби",
-          "კეჩხობი"
+          "კეჩხობი",
+          "Kechkhobi"
         ],
         "source": "osm"
       }
@@ -464,7 +527,8 @@
         "aliases": [
           "sadgeri",
           "садгери",
-          "სადგერი"
+          "სადგერი",
+          "Sadgeri"
         ],
         "source": "osm"
       }
@@ -487,7 +551,8 @@
         "aliases": [
           "timotesubani",
           "тимотесубани",
-          "ტიმოთესუბანი"
+          "ტიმოთესუბანი",
+          "Timotesubani"
         ],
         "source": "osm"
       }
@@ -513,7 +578,8 @@
           "ბორჯომი",
           "likani",
           "ликани",
-          "ლიკანი"
+          "ლიკანი",
+          "Borjomi"
         ],
         "source": "osm"
       }
@@ -536,7 +602,8 @@
         "aliases": [
           "kumlistsikhe",
           "кумлисцихе",
-          "ქუმლისციხე"
+          "ქუმლისციხე",
+          "Kumlistsikhe"
         ],
         "source": "osm"
       }
@@ -559,7 +626,8 @@
         "aliases": [
           "seturni",
           "сетурни",
-          "სეთურნი"
+          "სეთურნი",
+          "Seturni"
         ],
         "source": "osm"
       }
@@ -582,7 +650,8 @@
         "aliases": [
           "kobi",
           "коби",
-          "კობი"
+          "კობი",
+          "Kobi"
         ],
         "source": "osm"
       }
@@ -607,7 +676,8 @@
           "млета",
           "მლეთა",
           "ქვემო მლეთა",
-          "ზემო მლეთა"
+          "ზემო მლეთა",
+          "Mleta"
         ],
         "source": "osm"
       }
@@ -633,7 +703,8 @@
           "степанцминда",
           "казбеги",
           "სტეფანწმინდა",
-          "ყაზბეგი"
+          "ყაზბეგი",
+          "Stepantsminda"
         ],
         "source": "osm"
       }
@@ -656,7 +727,8 @@
         "aliases": [
           "arsha",
           "арша",
-          "არშა"
+          "არშა",
+          "Arsha"
         ],
         "source": "osm"
       }
@@ -679,7 +751,8 @@
         "aliases": [
           "garbani",
           "гарбани",
-          "გარბანი"
+          "გარბანი",
+          "Garbani"
         ],
         "source": "osm"
       }
@@ -702,7 +775,8 @@
         "aliases": [
           "sno",
           "сно",
-          "სნო"
+          "სნო",
+          "Sno"
         ],
         "source": "osm"
       }
