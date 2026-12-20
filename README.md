@@ -41,20 +41,20 @@ This dataset is an open extraction from **[Hotyata](https://hotyata.com)** (`geo
 
 ## Completeness & Coverage
 
-- **Total geo objects**: **1861** (`1795` streets, `36` districts, `30` suburbs)
-- **Verified & published**: **1795 / 1822 (98.5%)** of observed catalog streets (remaining 27 unconfirmed ad mentions/outliers are excluded)
-- **Streets with coordinates**: **1719 / 1795**
-- **Streets with district**: **1398 / 1795**
-- **Streets with NAPR (`maps.gov.ge`)**: **1251 / 1795**
-- **Streets with OpenStreetMap**: **1346 / 1795**
+- **Total geo objects**: **1739** (`1673` streets, `36` districts, `30` suburbs)
+- **Verified & published**: **1673 / 1678 (99.7%)** of observed catalog streets (remaining 5 unconfirmed ad mentions/outliers are excluded)
+- **Streets with coordinates**: **1615 / 1673**
+- **Streets with district**: **1382 / 1673**
+- **Streets with NAPR (`maps.gov.ge`)**: **1266 / 1673**
+- **Streets with OpenStreetMap**: **1239 / 1673**
 - **Suburbs with coordinates (OSM)**: **30 / 30**
 
 ### Streets by City
 
 | City | Verified (Published) | With Coords | With District | With NAPR | With OSM |
 |---|---:|---:|---:|---:|---:|
-| `tbilisi` | 1135 / 1152 (98.5%) | 1106 | 1066 | 1031 | 843 |
-| `batumi` | 639 / 649 (98.5%) | 593 | 311 | 214 | 502 |
+| `tbilisi` | 1117 / 1121 (99.6%) | 1096 | 1049 | 1021 | 838 |
+| `batumi` | 535 / 536 (99.8%) | 499 | 312 | 239 | 400 |
 | `bakuriani` | 15 / 15 (100.0%) | 15 | 15 | 4 | 0 |
 | `gudauri` | 6 / 6 (100.0%) | 5 | 6 | 2 | 1 |
 
@@ -62,7 +62,7 @@ This dataset is an open extraction from **[Hotyata](https://hotyata.com)** (`geo
 
 | Subset | Records | Formats |
 |---|---:|---|
-| `streets` | 1795 | `data/streets.parquet`, `data/streets.jsonl` |
+| `streets` | 1673 | `data/streets.parquet`, `data/streets.jsonl` |
 | `districts` | 36 | `data/districts.parquet`, `data/districts.jsonl`, `data/districts.geojson` |
 | `suburbs` | 30 | `data/suburbs.parquet`, `data/suburbs.jsonl`, `data/suburbs.geojson` |
 
